@@ -81,6 +81,26 @@ Título provisório: **O Brasil está envelhecendo. Nossas cidades estão prepar
 - Examinar como condições objetivas se relacionam com diferentes fases e necessidades da vida (estudo, trabalho, família e aposentadoria), sem presumir preferências individuais.
 - A conclusão deverá decorrer dos resultados; não inventar números, não garantir que uma categoria é superior e informar limitações de dados sobre custo de vida e bem-estar subjetivo.
 
+### Desdobramento: série de episódios
+
+A mesma pergunta pode originar uma série: custo de vida, trabalho, segurança, saúde, educação, mobilidade, ambiente urbano e síntese comparativa. Todos os episódios devem analisar indicadores verificáveis, com contexto nacional e estudos de caso.
+
+### Qualidade de vida ao longo da vida
+
+A escolha de onde morar depende das prioridades, necessidades, recursos e preferências de cada pessoa e família, que podem mudar ao longo do tempo. Investigar hipóteses, não afirmar que uma cidade menor é necessariamente mais barata, segura ou tranquila, nem que uma capital é necessariamente mais vantajosa.
+
+| Perfil ilustrativo | Dimensões a investigar |
+| --- | --- |
+| Jovens estudando ou iniciando a carreira | Ensino superior e técnico, oportunidades de emprego, mobilidade, moradia |
+| Casal com filhos pequenos | Creches, escolas, pediatria, segurança, tempo disponível para convivência, moradia |
+| Família com filhos em idade escolar ou universitária | Continuidade educacional, oferta de cursos, serviços especializados, deslocamento |
+| Pessoas em fase de consolidação profissional ou trabalho remoto | Renda e custo de vida, internet, conectividade e oportunidades compatíveis |
+| Aposentadoria e envelhecimento | Custo de vida, acesso a atenção básica e especializada, transporte acessível, lazer, rede familiar e social |
+
+Exemplo narrativo: uma família pode preferir uma cidade de porte médio quando os filhos são pequenos e posteriormente considerar uma cidade maior em função de oportunidades educacionais ou serviços especializados. Uma pessoa aposentada pode valorizar menor custo de moradia, mas também precisa considerar acesso à saúde e à rede de apoio. Essas possibilidades são hipóteses, não recomendações universais.
+
+Não atribuir pesos por faixa etária como se refletissem preferências observadas. Caso sejam usados cenários com ponderação multicritério, deixar os pesos explícitos como escolhas ilustrativas, testar como alterações nos pesos mudam a comparação e, idealmente, permitir ao público escolher suas prioridades. Distinguir indicadores das cidades de satisfação individual e preferências declaradas.
+
 Status: ideia prioritária para investigação, ainda sem resultados.
 
 ## Ficha para novas pautas
