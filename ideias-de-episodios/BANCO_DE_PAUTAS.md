@@ -51,6 +51,38 @@ Título provisório: **O Brasil está envelhecendo. Nossas cidades estão prepar
 5. Interpretação dos resultados e reflexão sobre planejamento urbano.
 6. Créditos, fontes e link para metodologia.
 
+## Pauta: Onde se vive melhor — na capital ou no interior?
+
+**Título provisório:** Capital ou interior: onde se vive melhor no Brasil?
+
+**Pergunta:** Como variam as condições de vida entre capitais e cidades do interior, e quais são as vantagens e limitações de cada perfil de município? Não pressupor uma resposta.
+
+**Relevância:** interessa a quem cogita mudar de cidade, trabalha remotamente, busca oportunidades de emprego, tem filhos ou está se aposentando; tema nacional que permite identificação e debate baseado em evidências.
+
+### Dimensões de análise
+
+| Dimensão | Indicadores candidatos | Fontes candidatas |
+| --- | --- | --- |
+| Trabalho e renda | Renda domiciliar por pessoa e indicadores de emprego formal, com atenção à informalidade | IBGE, RAIS e Novo Caged |
+| Habitação e custo de vida | Peso do aluguel na renda quando houver dados comparáveis; preços anunciados não equivalem a aluguéis efetivamente pagos | IBGE, levantamentos imobiliários complementares com cobertura verificada |
+| Mobilidade | Tempo de deslocamento, condições de acesso aos serviços, quando comparáveis | IBGE, dados municipais |
+| Saúde | Oferta de instalações e serviços por habitantes; acesso efetivo quando mensurável | DATASUS/CNES, IBGE |
+| Educação | Escolarização, indicadores da educação básica e oferta de ensino | INEP, IBGE |
+| Segurança | Taxas de ocorrências comparáveis por habitantes, com limites de registros e subnotificação | SINESP, secretarias estaduais |
+| Ambiente urbano | Arborização, cobertura vegetal, calor superficial e saneamento | IBGE, MapBiomas, Landsat, SINISA |
+
+### Como comparar
+
+- Distinguir capitais, municípios não capitais integrantes de regiões metropolitanas e cidades do interior, evitando tratar todo município não capital como pequeno ou rural.
+- Considerar porte populacional, região e características econômicas; estratificar a análise para não confundir efeitos de porte e localização.
+- Comparar indicadores de períodos e definições equivalentes; mostrar recortes amostrais e denominadores.
+- Exemplo de estudo de caso: São Paulo e São José dos Campos, com outras capitais e cidades do interior de diferentes regiões quando os dados permitirem. A dupla paulista ilustra a questão, mas não representa o país.
+- Mostrar cada dimensão separadamente, com gráficos, mapas, imagens aéreas e infográficos. Evitar declarar um vencedor universal; se houver índice composto, explicitar pesos e testar sensibilidade.
+- Examinar como condições objetivas se relacionam com diferentes fases e necessidades da vida (estudo, trabalho, família e aposentadoria), sem presumir preferências individuais.
+- A conclusão deverá decorrer dos resultados; não inventar números, não garantir que uma categoria é superior e informar limitações de dados sobre custo de vida e bem-estar subjetivo.
+
+Status: ideia prioritária para investigação, ainda sem resultados.
+
 ## Ficha para novas pautas
 
 - Pergunta de pesquisa:
