@@ -18,6 +18,16 @@ Slogan sugerido: **Dados reais. Descobertas interessantes. Um Brasil que você a
 - A IA apoia pesquisa, código, roteiro, edição e narração; verificações, interpretação e decisões editoriais permanecem humanas.
 - Não gerar conteúdo repetitivo em massa, dados fictícios, promessas de viralização ou garantias de monetização.
 
+## Formato dos episódios e séries
+
+- Duração máxima de **10 minutos por episódio**, incluindo encerramento. Faixa inicial sugerida: 6 a 10 minutos, conforme a complexidade da pauta.
+- Cada episódio responde a uma pergunta central e apresenta apenas os dados necessários para compreendê-la, preservando fontes e limitações.
+- Organizar temas abrangentes em séries de vários episódios complementares. Cada episódio deve ser compreensível isoladamente, mas pode convidar o público a assistir aos demais.
+- Exemplo de série: Capital ou Interior? Episódios sobre custo de vida, trabalho, segurança, saúde, educação, mobilidade, ambiente e síntese por fase da vida.
+- Referência editorial de mercado: [Elementar](https://www.youtube.com/@Elementar), pela abordagem documental e temas relevantes. Manter identidade visual, roteiro, pesquisa, gráficos e narração próprios; não reproduzir seu conteúdo.
+- Estrutura sugerida (ajustável): até 30 s para a pergunta inicial, cerca de 1 min de contexto, 5–6 min de evidências e comparações, e 1–2 min de interpretação e conclusão. Reservar os segundos finais para créditos e indicação do próximo episódio, sem exceder o limite.
+- Priorizar clareza e qualidade da pesquisa em vez de alongar artificialmente o vídeo ou publicar com frequência insustentável.
+
 ## Estratégia: por tema, sem restringir a capitais
 
 | Formato | Benefício | Limitação |
@@ -51,7 +61,7 @@ Exemplo: “Por que algumas cidades brasileiras são mais quentes que outras?”
 8. Revisar fatos, direitos de uso, acessibilidade e precisão visual; publicar com fontes e metodologia.
 9. Avaliar retenção, cliques, tempo de produção e comentários para melhorar o próximo episódio.
 
-Ferramentas candidatas: Python, Pandas, GeoPandas, QGIS, bibliotecas de visualização, editor de vídeo e IA como apoio. Preferir ferramentas gratuitas e abertos quando viáveis.
+Ferramentas candidatas: Python, Pandas, GeoPandas, QGIS, bibliotecas de visualização, editor de vídeo e IA como apoio. Preferir ferramentas gratuitas e abertas quando viáveis.
 
 ## Projeto-piloto e validação
 
